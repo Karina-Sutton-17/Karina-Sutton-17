@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hello there, I'm Karina-Sutton-17
 
-<!--
-**Karina-Sutton-17/Karina-Sutton-17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer who is never far from camping
 
-Here are some ideas to get you started:
+Good evening! I'm a DevOps engineer who enjoys open source. Building with Python & Flask. Speaks French, Japanese & a bit of Greek. 🔐
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Ruby` · `Java` · `Swift & iOS` · `C++ & Python` · `JavaScript & Node.js`
+
+**Curious about:** CLI design, developer tooling and testing
+
+**Random fact:** I think naming things is the hard part.
+
+**Who am I:** Backend developer · TypeScript & React.
+
+**Right now:** Learning PHP and SQL; Exploring performance; Building a local-first app.
+
+Thanks for stopping by!
